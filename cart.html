@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Ashu's</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="featured.html">Featured</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">New</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-bag"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        </div>
+    </header>
+
+    <main class="cart-page-container">
+        <h1 class="cart-title">YOUR CART</h1>
+
+        <div class="cart-content">
+            <div class="cart-items">
+                <h2>CART ITEMS</h2>
+
+                <div class="cart-item-card">
+                    <img src="https://imgs.search.brave.com/U8eXGHVlLCNFJ_RACv2zE_eiAWYqvVjq68B8y_yhKzY/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9jZG4u/cnVucmVwZWF0LmNv/bS9zdG9yYWdlL2dh/bGxlcnkvcHJvZHVj/dF9wcmltYXJ5LzQw/NDY5L25pa2UtanVu/aXBlci10cmFpbC0z/LTIyMTg2ODYyLTI1/MC5qcGc" alt="Nike Free TR" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-name">Nike Free TR</h3>
+                        <p class="cart-item-price">$129.99</p>
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <span class="qty-display">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="remove-item">× Remove</button>
+                    </div>
+                </div>
+
+                <div class="cart-item-card">
+                    <img src="https://imgs.search.brave.com/3mAvBRbFs0GIf6I09LzF97O2ktle59vfGcX82FdyE4w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kMW55/bWJrZW9tZW9xZy5j/bG91ZGZyb250Lm5l/dC9waG90b3MvMTUv/OTcvMjgxMTg4XzIy/ODE4X0wyLmpwZw" alt="Nike GS Pink" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-name">Nike GS Pink</h3>
+                        <p class="cart-item-price">$129.99</p>
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <span class="qty-display">2</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="remove-item">× Remove</button>
+                    </div>
+                </div>
+
+                </div>
+
+            <div class="order-summary">
+                <h2>ORDER SUMMARY</h2>
+                <div class="summary-line">
+                    <span>Subtotal:</span>
+                    <span>$519.96</span>
+                </div>
+                <div class="summary-line">
+                    <span>Estimated Tax:</span>
+                    <span>$31.20</span>
+                </div>
+                <div class="summary-line total-line">
+                    <span>Order Total:</span>
+                    <span>$551.16</span>
+                </div>
+                <button class="checkout-button">
+                    PROCEED TO CHECKOUT 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
